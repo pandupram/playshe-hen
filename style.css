@@ -29,6 +29,19 @@ h1 {
     color: white;
 }
 
+.loading-logo {
+    display: block;
+    width: min(360px, 70vw);
+    max-height: 280px;
+    margin: 35px auto 20px;
+    object-fit: contain;
+}
+
+.loading-logo + #msgs {
+    margin-top: 20px !important;
+    margin-bottom: 80px !important;
+}
+
 .profile-image {
     width: 42px;
     height: 42px;
