@@ -43,13 +43,6 @@
     var config_target = 0x0000;
     // Logging utility
     var outputConsole = document.getElementById("console");
-    function releaseLogo() {
-      var logo = document.querySelector(".loading-logo");
-      if (logo) {
-        logo.removeAttribute("src");
-        logo.parentNode.removeChild(logo);
-      }
-    }
     window.log = function (msg, color) {
       if (color === undefined) color = "#cccccc";
       outputConsole.innerHTML += '<span style="color:' + color + '">' + msg + '</span><br>';
@@ -88,7 +81,6 @@
       var isPS4 = ua.indexOf("PlayStation 4") !== -1;
       var is67x = ((ua.indexOf(" 6.70") !== -1) || (ua.indexOf(" 6.71") !== -1) || (ua.indexOf(" 6.72") !== -1));
       if (isPS4 && is67x && (window.applicationCache.status !== 0)) {
-        releaseLogo();
         var xhr = new XMLHttpRequest();
         xhr.open('GET', '672entrypoint.js', false);
         xhr.send('');
@@ -128,7 +120,6 @@
         if (!window.checkPlatformIsSupported()) {
           window.log("Mohon maaf, hanya untuk PS4 5.05, 6.70 - 9.60", "red");
         } else {
-          releaseLogo();
           if (config_target === 0x505) { // 5.05
             window.log("Starting 5.05 Exploit...");
             window.getScriptES5('505exploit.js', function () { setTimeout(exploit505, 3000); });

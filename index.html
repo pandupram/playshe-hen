@@ -23,19 +23,6 @@ document.addEventListener("DOMContentLoaded", function() {
         msgs.innerHTML = "Gagal memuat: " + src + " - Tekan OPTIONS > Settings > Clear Website Data";
     }
 
-    function releaseLogo() {
-        var logo = document.querySelector(".loading-logo");
-        if (logo) {
-            logo.removeAttribute("src");
-            logo.parentNode.removeChild(logo);
-        }
-    }
-
-    function startExploit(src) {
-        releaseLogo();
-        setTimeout(function() { loadScriptTag(src); }, 100);
-    }
-
     function loadScriptTag(src) {
         var script = document.createElement("script");
         script.src = src;
@@ -74,9 +61,9 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     } else {
         if (fwNum === 5.05 || fwNum === 5.07) {
-            startExploit("bpf-double-free/exploit.js");
+            loadScriptTag("bpf-double-free/exploit.js");
         } else if (fwNum >= 9.00 && fwNum <= 14.02) {
-            startExploit("wobkot/main.js");
+            loadScriptTag("wobkot/main.js");
         } else {
             msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
         }
