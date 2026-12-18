@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>PlayShe</title>
+    <title>Auto JB PS4</title>
     <script>
       if (window.applicationCache.status === 0) {window.location.replace("cache.html");}
     </script>
@@ -13,27 +13,9 @@
       #brand { padding: 18px 24px; border: 0; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #444; display:flex; align-items:center; }
       #brand img { width:24px; height:24px; border-radius:50%; margin-right:12px; background:#fff; }
 
-      #header-title {
-        text-align: center;
-        padding: 12px 24px 0;
-      }
-      .profile-image { width: 42px; height: 42px; margin-right: 12px; vertical-align: middle; border-radius: 50%; object-fit: cover; }
-      #loading-logo { position: fixed; top: 50%; left: 50%; width: min(360px, 70vw); max-height: 280px; object-fit: contain; transform: translate(-50%, -58%); }
-      #header-title h1 {
-        font-size: 38px;
-        line-height: 1.25;
-        font-weight: bold;
-        color: #fff;
-        text-align: center;
-      }
-      #header-title hr {
-        border: 0;
-        border-top: 1px solid #333;
-        width: 92%;
-        margin: 14px auto 0;
-      }
+      #loading-logo { position: fixed; top: 50%; left: 50%; width: min(560px, 85vw); max-height: 420px; object-fit: contain; transform: translate(-50%, -58%); }
 
-      #spin { position: fixed; top: calc(50% + 145px); left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 4px solid #1a1a1a; border-top-color: #fff; border-radius: 50%; animation: spin 1s linear infinite; }
+      #spin { position: fixed; top: calc(50% + 220px); left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 4px solid #1a1a1a; border-top-color: #fff; border-radius: 50%; animation: spin 1s linear infinite; }
       @keyframes spin { to { transform: rotate(360deg); } }
 
       #msg { position: fixed; top: 50%; left: 0; right: 0; transform: translateY(-50%); text-align: center; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #f44; display: none; }
@@ -127,12 +109,7 @@
     </style>
   </head>
   <body>
-    <div id="header-title">
-      <h1>PlayShe</h1>
-      <hr />
-    </div>
-
-    <img id="loading-logo" src="../PROPIL.png" alt="Logo PlayShe">
+    <img id="loading-logo" src="../PROPIL.png" alt="Logo">
     <div id="spin"></div>
     <div id="msg">Gagal, Tahan tombol PS > Power > Restart PS4</div>
 

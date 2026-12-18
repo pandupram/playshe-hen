@@ -9,44 +9,12 @@
         font-family: "Segoe UI", Tahoma, sans-serif;
         text-align: center;
       }
-      .container {
-		position: relative;
-		z-index: 2;
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		align-items: center;
-        }
-      .header-section {
-		text-align: center;
-      }
-      .main-title {
-		background: linear-gradient(45deg, #ff00aa, #00ffff, #ff00ff, #00ff9d);
-		background-size: 300% 300%;
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		animation: gradientFlow 8s ease infinite;
-		text-shadow: 0 0 30px rgba(255, 0, 170, 0.7);
-      }
       .loading-logo {
         display: block;
-        width: min(360px, 70vw);
-        max-height: 280px;
-        margin: 45px auto 20px;
+        width: min(560px, 85vw);
+        max-height: 420px;
+        margin: 55px auto 25px;
         object-fit: contain;
-      }
-      .profile-image {
-        width: 42px;
-        height: 42px;
-        margin-right: 12px;
-        vertical-align: middle;
-        border-radius: 50%;
-        object-fit: cover;
-      }
-      @keyframes gradientFlow {
-		0% {background-position: 0% 50%;}
-		50% {background-position: 100% 50%;}
-		100% {background-position: 0% 50%;}
       }
       #console {
         font-family: monospace;
@@ -63,12 +31,7 @@
     </script>
   </head>
   <body>
-    <div class="container">
-        <div class="header-section">
-            <h1 class="main-title">PlayShe</h1>
-        </div>
-    </div>
-    <img class="loading-logo" src="../PROPIL.png" alt="Logo PlayShe">
+    <img class="loading-logo" src="../PROPIL.png" alt="Logo">
     <div style='text-align:left;position:fixed;left:10px;bottom:10px;width:100%;font-size:12px;color:#888'><center>Matur suwun</center></div>
 	<pre id="console"></pre>
   </body>
