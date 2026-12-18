@@ -154,6 +154,14 @@
         detectedFirmware = fwMatch[1] + "." + fwMinor;
       }
 
+      function releaseLogo() {
+        var logo = document.getElementById("loading-logo");
+        if (logo) {
+          logo.removeAttribute("src");
+          logo.parentNode.removeChild(logo);
+        }
+      }
+
       function loaderError() {
         document.body.className = "fail";
         var m = "Loader files unavailable. Reconnect Wi-Fi and reload index.html to refresh the cache.";
@@ -166,7 +174,8 @@
           "Hanya untuk PS4 firmware 14.04";
       } else {
         document.getElementById("state").textContent = "Auto JB PS4 14.04";
-        import("./js/jb.js").catch(loaderError);
+        releaseLogo();
+        setTimeout(function() { import("./js/jb.js").catch(loaderError); }, 100);
       }
     </script>
   </body>
