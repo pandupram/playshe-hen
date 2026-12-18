@@ -1,11 +1,11 @@
 CACHE MANIFEST
-# v1.7
+# v1.9
 
 CACHE:
 index.html
 cache_wobkot.html
 style.css
-PROPIL.png
+PROPIL.svg
 goldhen.bin
 fan.bin
 wobkot/kernel.js

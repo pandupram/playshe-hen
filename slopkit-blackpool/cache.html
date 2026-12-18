@@ -8,7 +8,7 @@ html,body{
     margin:0;
     width:100%;
     height:100%;
-    background:#111;
+    background:radial-gradient(ellipse at 50% 35%, #1a2130 0%, #0d1119 42%, #080809 78%);
     color:#fff;
     font-family:Arial,Helvetica,sans-serif;
     overflow:hidden;
@@ -18,17 +18,23 @@ body{
 }
 #cache-logo{
     display:block;
-    width:min(560px,85vw);
-    max-height:420px;
+    width:min(192px,70vw);
+    max-height:154px;
     margin:0 auto 25px;
     object-fit:contain;
+    filter:drop-shadow(0 10px 22px rgba(0,0,0,.55));
 }
 #cache-box{
     position:fixed;
     top:50%;
     left:50%;
     transform:translate(-50%,-50%);
-    width:min(760px,88vw);
+    width:min(380px,78vw);
+    padding:16px;
+    border:1px solid #293447;
+    border-radius:18px;
+    background:rgba(11,15,23,.76);
+    box-shadow:0 18px 42px rgba(0,0,0,.32);
     text-align:center;
 }
 h1{
@@ -63,7 +69,7 @@ h1{
 #fill{
     width:0%;
     height:100%;
-    background:#2f78c4;
+    background:linear-gradient(90deg,#5879f4,#72c7ff);
     transition:width .15s linear;
 }
 #percent{
@@ -71,13 +77,24 @@ h1{
     color:#9bbfe3;
     font-weight:800;
 }
+.credits-line{
+    margin-top:20px;
+    color:#7f8998;
+    font-size:11px;
+    line-height:1.55;
+}
+.credits-line strong{
+    display:block;
+    color:#b9c8dc;
+    font-size:12px;
+}
 #back{
     margin-top:28px;
     display:inline-block;
     padding:12px 22px;
     border-radius:10px;
-    border:1px solid #3c78ad;
-    background:#1c3852;
+    border:1px solid #526cbe;
+    background:#273b72;
     color:#fff;
     font-weight:800;
     text-decoration:none;
@@ -86,7 +103,7 @@ h1{
 </head>
 <body>
 <div id="cache-box">
-    <img id="cache-logo" src="../PROPIL.png" alt="Logo">
+    <img id="cache-logo" src="../PROPIL.svg" alt="Logo">
     <h1>Auto JB PS4 14.04</h1>
     <p id="subtitle">Cache</p>
     <div id="status">Menyiapkan cache...</div>
@@ -94,6 +111,7 @@ h1{
     <div class="bar"><div id="fill"></div></div>
     <div id="percent">0%</div>
     <a id="back" href="index.html">Kembali ke Beranda</a>
+    <div class="credits-line"><strong>Matur suwun</strong>TheFloW · SpecterDev · ChendoChap · Znullptr · Sleirsgoevy · SiSTRo · Feyzee · AlAzif · Kameleon · abc · ufm42 · GamerHack</div>
 </div>
 
 <script>

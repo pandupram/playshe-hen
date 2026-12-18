@@ -13,7 +13,8 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #080809;
+    background:
+        radial-gradient(ellipse at 50% 35%, #1a2130 0%, #0d1119 42%, #080809 78%);
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
 }
@@ -31,22 +32,47 @@ h1 {
 
 .loading-logo {
     display: block;
-    width: min(560px, 85vw);
-    max-height: 420px;
-    margin: 55px auto 25px;
+    width: min(192px, 70vw);
+    max-height: 154px;
+    margin: 70px auto 28px;
     object-fit: contain;
+    filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .55));
 }
 
 .loading-logo + #msgs {
     margin-top: 20px !important;
-    margin-bottom: 80px !important;
+    display: inline-block;
+    max-width: min(620px, 86vw);
+    margin-bottom: 65px !important;
+    padding: 5px 10px;
+    border: 1px solid #293447;
+    border-radius: 12px;
+    background: rgba(11, 15, 23, .76);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, .28);
 }
 
 
-h1.credits-line {
-    font-size: 20px;
-    font-weight: normal;
-    letter-spacing: 0;
+.credits-line {
+    position: relative;
+    z-index: 1;
+    width: min(760px, 88vw);
+    margin: 0 auto;
+    color: #7f8998;
+    font-size: 12px;
+    line-height: 1.65;
+    letter-spacing: .03em;
+}
+
+.credits-line strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #b9c8dc;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.credits-line span {
+    display: block;
 }
 
 #msgs {
@@ -59,6 +85,74 @@ h1.credits-line {
 
 #msgs.page-title {
     font-size: 25px;
+}
+
+#msgs.hacker-status {
+    color: #b9f8d8;
+    font-family: "Courier New", monospace;
+    font-size: clamp(13px, 2vw, 16px) !important;
+    font-weight: normal;
+    letter-spacing: .04em;
+    white-space: nowrap;
+    text-shadow: none;
+}
+
+#msgs.hacker-status::before {
+    content: "> SYSTEM LOG";
+    display: inline;
+    margin-right: 8px;
+    color: #5cc9a1;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: .16em;
+}
+
+#msgs.hacker-status::after {
+    content: "_";
+    display: inline-block;
+    margin-left: 5px;
+    color: #72c7ff;
+    animation: terminal-cursor .85s steps(1, end) infinite;
+}
+
+@keyframes terminal-cursor {
+    50% { opacity: 0; }
+}
+
+#msgs.terminal-log {
+    width: min(460px, 82vw);
+    margin: 20px auto 65px !important;
+    padding: 14px 16px;
+    border: 1px solid #2e755f;
+    border-radius: 10px;
+    background: #07110e;
+    box-shadow: inset 0 0 26px rgba(42, 255, 173, .06), 0 14px 32px rgba(0, 0, 0, .28);
+    color: #a5f6cd;
+    font-family: "Courier New", monospace;
+    font-size: clamp(14px, 2.3vw, 18px);
+    font-weight: normal;
+    line-height: 1.7;
+    letter-spacing: .04em;
+    text-align: left;
+    text-shadow: none;
+}
+
+.terminal-log span {
+    display: block;
+}
+
+.terminal-prompt::before {
+    content: "[SYSTEM] ";
+    color: #5cc9a1;
+}
+
+.terminal-error {
+    color: #ff6e78;
+    font-weight: bold;
+}
+
+.terminal-error::before {
+    content: "[ERROR] ";
 }
 
 a {

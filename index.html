@@ -6,10 +6,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<img class="loading-logo" src="PROPIL.png" alt="Logo">
-<h1 id="msgs" style="font-size: 30px;margin-top: 65px;margin-bottom: 455px;">Loading...</h1><br>
+<img class="loading-logo" src="PROPIL.svg" alt="Logo">
+<h1 id="msgs" class="hacker-status" style="font-size: 30px;margin-top: 65px;margin-bottom: 455px;">Loading...</h1><br>
 <br>
-<h1 class="credits-line">Matur suwun</h1>
+<div class="credits-line"><strong>Matur suwun</strong><span>TheFloW · SpecterDev · ChendoChap · Znullptr · Sleirsgoevy · SiSTRo · Feyzee · AlAzif · Kameleon · abc · ufm42 · GamerHack</span></div>
 <script>
 document.addEventListener("DOMContentLoaded", function() {
     var msgs = document.getElementById("msgs");
@@ -34,7 +34,8 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     if (!isPS4) {
-        msgs.innerHTML = "Hanya untuk PS4 Firmware 5.05 - 14.04";
+        msgs.className = "terminal-log";
+        msgs.innerHTML = '<span class="terminal-prompt">&gt; DEVICE CHECK</span><span class="terminal-error">ACCESS DENIED</span><span>Hanya untuk PS4 Firmware 5.05 - 14.04</span>';
         return;
     }
 

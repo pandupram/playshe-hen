@@ -4,25 +4,49 @@
     <title>Auto JB PS4 6.70 - 8.52</title>
     <style>
       body {
-        background-color: #000000;
+        background: radial-gradient(ellipse at 50% 35%, #1a2130 0%, #0d1119 42%, #080809 78%);
         color: #ffffff;
         font-family: "Segoe UI", Tahoma, sans-serif;
         text-align: center;
       }
       .loading-logo {
         display: block;
-        width: min(560px, 85vw);
-        max-height: 420px;
-        margin: 55px auto 25px;
+        width: min(192px, 70vw);
+        max-height: 154px;
+        margin: 70px auto 28px;
         object-fit: contain;
+        filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .55));
       }
+      .credits-line {
+        position: fixed;
+        right: 12px;
+        bottom: 10px;
+        left: 12px;
+        color: #7f8998;
+        font-size: 11px;
+        line-height: 1.55;
+      }
+      .credits-line strong { display: block; color: #b9c8dc; font-size: 12px; }
       #console {
         font-family: monospace;
         color: #ffffff;
-        padding: 12px;
+        width: min(380px, 78vw);
+        min-height: 34px;
+        margin: 0 auto;
+        padding: 8px 10px;
+        border: 1px solid #293447;
+        border-radius: 10px;
+        background: rgba(11, 15, 23, .76);
+        box-shadow: 0 14px 32px rgba(0, 0, 0, .28);
         font-size: 18px;
         text-align: left;
       }
+      #console:not(:empty)::after {
+        content: "_";
+        color: #72c7ff;
+        animation: terminal-cursor .85s steps(1, end) infinite;
+      }
+      @keyframes terminal-cursor { 50% { opacity: 0; } }
     </style>
     <script>
       if (window.applicationCache.status === 0) { // 0: UNCACHED
@@ -31,8 +55,8 @@
     </script>
   </head>
   <body>
-    <img class="loading-logo" src="../PROPIL.png" alt="Logo">
-    <div style='text-align:left;position:fixed;left:10px;bottom:10px;width:100%;font-size:12px;color:#888'><center>Matur suwun</center></div>
+    <img class="loading-logo" src="../PROPIL.svg" alt="Logo">
+    <div class="credits-line"><strong>Matur suwun</strong>TheFloW · SpecterDev · ChendoChap · Znullptr · Sleirsgoevy · SiSTRo · Feyzee · CM<br>dan seluruh kontributor PS4 scene</div>
 	<pre id="console"></pre>
   </body>
   <script>
